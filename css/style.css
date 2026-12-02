@@ -1,0 +1,357 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+html{
+    font-family: "Bebas Neue", sans-serif;
+}
+header nav{
+    width: 100%;
+    height: 100px;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 20px;
+    background-color: black;
+    align-items: center;
+    font-size: 20px;
+    font-family: "Bebas Neue", sans-serif;
+}
+header nav .logo{
+    width: 15%;
+    height: 100px;
+    display: flex;
+}
+header #menu{
+    width: 75%;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    justify-content: right;
+    padding: 10px 10px;
+    color: white;
+}
+header nav #ctanav{
+    width: 15%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    padding: 10px 10px;
+}
+main{
+    width: 100%;
+    height: 6850px;
+}
+header{
+    width: 100%;
+    height: 800px;
+    display: flex;
+    background-image: url(../img/images__1_-removebg-preview\ 1.jpg);
+    background-size: 1600px 800px;
+    background-position: center;
+    background-repeat: no-repeat;
+    flex-direction: column;
+    align-items: center;
+}
+header #contentheader{
+    width: 60%;
+    height: 800px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 30px;
+    color: rgb(255, 255, 255);
+    text-align: center;
+}
+#sobre-nosotros{
+    width: 100%;
+    height: 1000px;
+    display: flex;
+    background-image: url(../img/sobrenosotros.jpg);
+    background-repeat: no-repeat;
+    color: white;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+section #contentsuperior{
+    display: flex;
+    width: 70%;
+    height: 500px;
+    align-items: center;
+}
+section #contentinferior{
+    width: 100%;
+    height: 1000px;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 20px;
+    font-family: "Bebas Neue", sans-serif;
+    align-items: center;
+}
+article .cardssobrenosotros{
+    width: 400px;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    background-color: white;
+    color: black;
+    border: 2PX;
+    border-color: black;
+    border-style: solid;
+    padding: 60px;
+}
+article .imgcards{
+    width: 300px;
+}
+main #infogeneral{
+    width: 100%;
+    height: 420px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+main #logosdt{
+    display: flex;
+    gap: 20px;
+}
+main #infgeneralabajo{
+    width: 100%;
+    height: 270px;
+    display: flex;
+    background-image: url(../img/Fondoinfogeneral.jpg);
+    color: white;
+    align-items: center;
+    font-family: "Bebas Neue", sans-serif;
+    text-align: center;
+}
+main #ruta{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+section .scrollanimation{
+    width: 350px;
+    height: 250px;
+}
+section #ppnuestraruta{
+    width: 100%;
+    gap: 50px 50PX;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25PX;
+    padding: 40PX;
+    background-image: url(../img/RutaIMG.jpg);
+    color: white;
+    background-color: aqua;
+}
+section #vineta{
+    width: 50%;
+    padding: 50PX;
+}
+section #textosizq{
+    width: 50%;
+}
+section #scrollimg{
+    width: 100%;
+    height: 350px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    gap: 15px;
+    border: solid;
+    border-color: black;
+}
+main #requisitosdeparticipacion{
+    width: 100%;
+    height: 1000px;
+    display: flex;
+    justify-content: center;
+    background-color: beige;
+    padding: 40px 40px;
+    gap: 40px;
+    background-image: url(../img/Requisitos\ de\ participacion.jpg);
+    align-items: center;
+    justify-content: center;
+}
+main #requisitosdeparticipacion h2{
+    color: white;
+    font-size: 40px;
+}
+main section .cardslargas{
+    width: 100%;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    font-size: 20px;
+    background-color: white;
+    color: black;
+    text-align: center;
+    align-items: center;
+
+}
+section #imgmuchacha{
+    width: 700px;
+    height: 600px;
+    background-color: white;
+    align-items: center;
+    justify-content: center;
+    
+}
+section #cardslargasizq{
+    width: 50%;
+    gap: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+main #Carrusel{
+    width: 100%;
+    height: 900px;
+    background-color: yellowgreen;
+    justify-content: end;
+    display:flex ;
+    background-image: url(../img/Carrusel1.jpg);
+
+}
+section .imgcarru1{
+    width: 50%;
+    height: 1000px;
+    display:flex ;
+    flex-direction: column;
+    font-size: 30px;
+    align-items: center;
+    gap: 700px;
+    color: white;
+    padding: 40px 40px;
+    align-items: end;
+}
+section .imgcarru1 h3{
+    background-color: rgb(0, 0, 0);
+    padding: 20px 20px;
+}
+main #Merchandising1{
+    width: 100%;
+    background-image: url(../img/Merchandising\ oficial\ fondo\ 1.jpg);
+}
+main #Merchandising2{
+    width: 100%;
+    background-image: url(../img/Merchandisingoficial2.jpg);
+}
+section #mercha1{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    color: white;
+    justify-content: space-between;
+    font-size: 40px;
+    padding: 0px 40px;
+}
+section #mercha2{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    color: white;
+    justify-content: space-between;
+    font-size: 40px;
+    padding: 0px 40px;
+}
+section #mercha3{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    color: white;
+    font-size: 40px;
+    padding: 0px 40px;
+    justify-content: space-between;
+}
+section #mercha4{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    color: white;
+    justify-content: space-between;
+    font-size: 40px;
+    padding: 0px 40px;
+}
+section #infouno{
+    width: 50%;
+    height: 700px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    color: white;
+    font-size: 20px;
+    background-color: rgba(4, 4, 4, 0.4) ;
+}
+section #btnarrow{
+    width: 50%;
+    display:flex;
+    align-items: center;
+    color: white;
+    font-size: 40px;
+    padding: 20px 20px;
+    border: solid;
+    border-color: white;
+    justify-content: center;
+    border-radius: 12px;
+}
+section #papacontacto{
+    display: flex;
+    width: 100%;
+    background-image: url(../img/Contacto.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    align-items: center;
+    justify-content: center;
+}
+footer{
+    width: 100%;
+    height: 300px;
+    background-color: black;
+    color: white;
+    padding: 20px 20px;
+    gap: 50px;
+    align-items: center;
+}
+footer #textosarribafooter{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+footer #cardsfooter{
+    width: 100%;
+    display: flex;
+    gap: 50PX;
+    justify-content: center;
+}
+footer .cardsfooterr{
+    width:200PX;
+    height: 200px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    border: solid;
+    border-color: white;
+    padding: 20px 20px;
+}
+footer #textosarribafooter{
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}
